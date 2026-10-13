@@ -28,12 +28,12 @@ These six upstream skills are exact, commit-pinned snapshots. Their top-level li
 
 | Skill | Typical use |
 | --- | --- |
-| [postgres-database-migration](postgres-database-migration/SKILL.md) | Plan and test PostgreSQL schema migrations. |
-| [vercel-react-best-practices](vercel-react-best-practices/SKILL.md) | Review React and Next.js performance. |
-| [redis-core](redis-core/SKILL.md) | Choose Redis data structures and key conventions. |
-| [redis-connections](redis-connections/SKILL.md) | Configure clients, pooling, and pipelining. |
-| [redis-security](redis-security/SKILL.md) | Configure Redis authentication, TLS, and access controls. |
-| [redis-observability](redis-observability/SKILL.md) | Monitor Redis and investigate performance. |
+| [postgres-database-migration](vendor/timescale/postgres-database-migration/SKILL.md) | Plan and test PostgreSQL schema migrations. |
+| [vercel-react-best-practices](vendor/vercel/vercel-react-best-practices/SKILL.md) | Review React and Next.js performance. |
+| [redis-core](vendor/redis/redis-core/SKILL.md) | Choose Redis data structures and key conventions. |
+| [redis-connections](vendor/redis/redis-connections/SKILL.md) | Configure clients, pooling, and pipelining. |
+| [redis-security](vendor/redis/redis-security/SKILL.md) | Configure Redis authentication, TLS, and access controls. |
+| [redis-observability](vendor/redis/redis-observability/SKILL.md) | Monitor Redis and investigate performance. |
 
 [Trail of Bits Differential Review](https://github.com/trailofbits/skills/tree/main/plugins/differential-review) is tracked as a **complete native Codex plugin**, including its agents, command, skill, and references. It is installed from its pinned Git marketplace rather than copied into this catalog.
 
