@@ -35,7 +35,7 @@
       "id": "vercel",
       "repository": "https://github.com/vercel-labs/agent-skills.git",
       "ref": "main",
-      "commit": "063bee94c3f4df8453406c830b0a7df0f2860278",
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
       "kind": "skills",
       "attribution": "Vercel Engineering",
       "license": {
@@ -53,10 +53,10 @@
           "path": "skills/react-best-practices",
           "name": "vercel-react-best-practices",
           "destination": "vendor/vercel/vercel-react-best-practices",
-          "tree": "343db72180d05814949fef7d46be96b5c6ee86b3"
+          "tree": "a77b7afc12ff3069c9742c7e821e03657c1ebd39"
         }
       ],
-      "snapshot_sha256": "fe509c488ff7f25f4bd095e4cf26339cab68a515c536a239e7adbcdfc2fd15fa"
+      "snapshot_sha256": "7853979a760c2fd223a62f8bb88dc6223bd3a85a8992589ec4869350f1990000"
     },
     {
       "id": "redis",
